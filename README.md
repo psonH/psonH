@@ -1,38 +1,31 @@
 # Hi, I'm Priyank 👋
 
-Frontend developer with a background in React, TypeScript, and GraphQL — currently building back toward engineering after a detour through digital marketing and analytics. I've honed a multitude of skills at this point, from development to automation and analytics, from UX to marketing. I consider myself a multi-potentialite. 
+I'm a marketing engineer in Ottawa. I build the tracking, automation and AI tools that marketing teams run on.
 
-Previously built UI systems at ConnectWise (IAM dashboards, component libraries, GraphQL APIs) and contributed to Nokia's NSP platform (React, Cypress, Docker). Along the way, I picked up hands-on fluency in automation, analytics tooling, and API integrations that most pure frontend 
-devs don't have.
+At Hawn Consulting I run conversion tracking, lifecycle email, paid media and reporting for 20+ client accounts. Before that I spent two years building React interfaces at ConnectWise and eight months automating UI tests at Nokia. When a tag misfires or an integration breaks, I open the console instead of opening a ticket.
 
-MSc in Digital Transformation and Innovation, University of Ottawa.
+## Marketing systems I've built
 
----
+Client names stay private, so these link to case studies instead of code.
 
-## What I'm working with
+- **[One source of truth for a retailer's sales](https://priyankhajela.com/case-studies/one-source-of-truth-for-a-retailers-sales/)**: GA4, Tag Manager and Meta Pixel tracking for an online store, with $19.17 in tracked sales for every $1 of Google ad cost (January to November 2026).
+- **[An inbox that files its own service requests](https://priyankhajela.com/case-studies/an-inbox-that-files-its-own-service-requests/)**: Gmail, Zapier and AI sort incoming email and log service requests in the CRM. An estimated 200+ requests processed in the 2026 season.
+- **[A community fair's ticket season](https://priyankhajela.com/case-studies/a-community-fairs-ticket-season/)**: event emails and tracking for a season that sold 6,066 tickets online.
 
-**Frontend:** React · TypeScript · JavaScript · Redux · Next.js · Tailwind CSS · GraphQL · Apollo  
-**Testing:** Cypress · Jest · React Testing Library · Selenium · Robot Framework  
-**DevOps & Tools:** Docker · Jenkins · GitLab CI · Git · Postman  
-**Other:** Python · Node.js · REST APIs · GA4 · Figma
+## Code you can read here
 
----
+- **[Imaq](https://github.com/psonH/imaq)**: a water-tracking app for homes in Inukjuak, Nunavik. It forecasts how long a tank will last, requests a delivery before a blizzard and plans the truck routes. Built with React, TypeScript and Claude at Hack for Humanity Ottawa 2026, using simulated tank data. [Try it](https://imaq-sooty.vercel.app)
+- **[devfinder](https://github.com/psonH/devfinder)**: search any GitHub username for its profile, repositories and language breakdown. React and the GitHub REST API.
+- **[Kanban board](https://github.com/psonH/kanban-board)**: a drag-and-drop task board with four stages and due dates. Astro, React and TypeScript.
+- **[Anime Catalog](https://github.com/psonH/Anime-Catalog-Next.js)**: a server-rendered catalogue that keeps loading as you scroll. Next.js 14. [Try it](https://pson-anime-vault.vercel.app)
 
-## A few things I've built
+## What I work with
 
-- **[SynthScribe](https://github.com/psonH/SynthScribe-GPT-4-Summarizer)** — Article summarizer using OpenAI GPT-4 and React
-- **[DevFinder](https://github.com/psonH/devfinder)** — GitHub user search built with vanilla JavaScript
-- **[Anime Catalog](https://github.com/psonH/Anime-Catalog-Next.js)** — Next.js app with SSR, server actions, and infinite scroll
-- **[Portfolio](https://priyankhajela.vercel.app)** — Built with Next.js, GSAP, and Prismic CMS
-
----
-
-## Currently
-
-- Sharpening TypeScript and system design fundamentals
-- Building projects that bridge frontend engineering and data/analytics
-- Open to frontend and full-stack roles in Ottawa or remote
+**Tracking and reporting:** GA4, Google Tag Manager, Meta Pixel, Data Studio, Power BI  
+**Campaigns and automation:** Google Ads, Meta Ads, Klaviyo, Mailchimp, Zapier, Claude  
+**Code:** JavaScript, TypeScript, React, Next.js, HTML, CSS, WordPress, Shopify  
+**Learning now:** SQL for marketing data, Salesforce, HubSpot
 
 ---
 
-📬 [LinkedIn](https://linkedin.com/in/priyank-hajela) · [Portfolio](https://priyankhajela.vercel.app)
+[priyankhajela.com](https://priyankhajela.com) · [LinkedIn](https://www.linkedin.com/in/priyank-hajela/) · [Medium](https://medium.com/@priyankhajela)

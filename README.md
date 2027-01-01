@@ -1,6 +1,6 @@
 # Hi, I'm Priyank 👋
 
-I'm a marketing engineer in Ottawa. I build the tracking, automation and AI tools that marketing teams run on.
+I'm part growth marketer, part engineer, in Ottawa. I build the systems, tools and AI workflows that help marketing teams understand their data, grow their pipeline and get hours back.
 
 At Hawn Consulting I run conversion tracking, lifecycle email, paid media and reporting for 20+ client accounts. Before that I spent two years building React interfaces at ConnectWise and eight months automating UI tests at Nokia. When a tag misfires or an integration breaks, I open the console instead of opening a ticket.
 
@@ -24,7 +24,7 @@ Client names stay private, so these link to case studies instead of code.
 **Tracking and reporting:** GA4, Google Tag Manager, Meta Pixel, Data Studio, Power BI  
 **Campaigns and automation:** Google Ads, Meta Ads, Klaviyo, Mailchimp, Zapier, Claude  
 **Code:** JavaScript, TypeScript, React, Next.js, HTML, CSS, WordPress, Shopify  
-**Learning now:** SQL for marketing data, Salesforce, HubSpot
+**Learning now:** HubSpot and SQL for marketing data, with Salesforce next
 
 ---
 
